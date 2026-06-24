@@ -12,7 +12,7 @@ namespace esphome {
 namespace profalux_controler {
 
 void trace_free_heap(const char *TAG) {
-  uint32_t fm = rp2040.getFreeHeap();
+  uint32_t fm = ::rp2040.getFreeHeap();
   ESP_LOGD(TAG, "Free heap: %d", fm);
 }
 

@@ -1,0 +1,17 @@
+Pour développer / mettre au point le code :
+1) Modifier le .yaml dans esphome pour activer les sources locaux au lieu du dépôt Github
+2) Activer dans HA l'appli SMB Share pour accéder au répertoire config/esphome/my_components et
+   éditer les sources commodément.
+3) éditer ces sources via le share, par exemple sous VSCode
+4) recompiler et tester sous ESPHome Builder
+5) aller dans .../dev/Home-Assistant/ESPHome/esphome/components/profalux_controler
+6) vérifier qu'on est à jour de main
+7) créer une branche dev-x.y et y switcher
+8) copier les sources depuis le share SMB vers ce dossier
+9) commiter sur la branche + push
+10) modifier le .yaml pour utiliser la version git dev-x.yaml
+11) compiler et tester
+12) rapatrier la branche dev-x.y sur main
+13) créer la branche prod-x.yaml
+14) modifier le .yaml pour utiliser la version git prod-x.yaml
+15) compiler et tester
