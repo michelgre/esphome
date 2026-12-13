@@ -23,7 +23,8 @@ external_components:
       #components: [ profshutter ]
       #  type: local
       #  path: components
-      refresh: 0s
+      # ne pas oublier de mettre refresh:0s pour recompiler suite à corrections
+      refresh: never
 
 rp2:
   board: rpipicow
