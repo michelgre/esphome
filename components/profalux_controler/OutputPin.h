@@ -12,7 +12,7 @@ namespace outputpin {
  
 class OutputPin : public gpio::GPIOBinaryOutput {
  protected:
-  rp2040::RP2040GPIOPin *myPin = NULL;
+  rp2::RP2GPIOPin *myPin = NULL;
   
  public:
   OutputPin(int pinNumber);
