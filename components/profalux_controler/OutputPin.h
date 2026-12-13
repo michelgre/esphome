@@ -3,16 +3,17 @@
 #include "esphome/components/rp2/core.h"
 #include "esphome/components/rp2/gpio.h"
 #include "esphome/components/rp2/preferences.h"
-#include "esphome/components/gpio/output/gpio_binary_output.h"
+#include "esphome/components/output/binary_output.h"
 #include "esphome/core/application.h"
 
 namespace esphome {
 namespace mr {
 namespace outputpin {
  
-class OutputPin : public gpio::GPIOBinaryOutput {
+class OutputPin : public output::BinaryOutput {
  protected:
   rp2::RP2GPIOPin *myPin = NULL;
+  void write_state(bool state) override;
   
  public:
   OutputPin(int pinNumber);

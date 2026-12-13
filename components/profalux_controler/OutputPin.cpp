@@ -13,8 +13,13 @@ OutputPin::OutputPin(int pinNumber) {
   this->myPin->set_pin(pinNumber);
   this->myPin->set_inverted(false);
   this->myPin->set_flags(gpio::Flags::FLAG_OUTPUT);
-  this->set_pin(this->myPin);
-  this->setup();
+  this->turn_off();
+  this->myPin->setup();
+  this->turn_off();
+}
+
+void OutputPin::write_state(bool state) {
+  this->myPin->digital_write(state);
 }
     
 } // 
