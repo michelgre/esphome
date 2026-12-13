@@ -1,8 +1,8 @@
 #pragma once
 
 #include "esphome/components/rp2040/core.h"
-#include "esphome/components/rp2040/gpio.h"
-#include "esphome/components/rp2040/preferences.h"
+#include "esphome/components/rp2/gpio.h"
+#include "esphome/components/rp2/preferences.h"
 #include "esphome/components/gpio/output/gpio_binary_output.h"
 #include "esphome/core/application.h"
 
