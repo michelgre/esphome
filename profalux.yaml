@@ -19,8 +19,8 @@ external_components:
     - source:
         type: git
         url: https://github.com/michelgre/esphome
-        ref: prod-1.5
-      refresh: never
+        ref: prod-1.6
+      refresh: 0s
         
     #  #components: [ profshutter ]
     #- source:
