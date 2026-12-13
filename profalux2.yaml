@@ -17,12 +17,12 @@ esphome:
 
 external_components:
     - source:
-        type: git
-        url: https://github.com/michelgre/esphome
-        ref: dev-1.6
+      #  type: git
+      #  url: https://github.com/michelgre/esphome
+      #  ref: dev-1.6
       #components: [ profshutter ]
-      #  type: local
-      #  path: components
+        type: local
+        path: components
       refresh: 0s
 
 rp2:
