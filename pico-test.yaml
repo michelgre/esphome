@@ -1,0 +1,40 @@
+esphome:
+  name: pico-test
+  friendly_name: Pico Test
+
+#external_components:
+#    - source:
+#        type: git
+#        url: https://github.com/michelgre/esphome
+#        ref: prod-1.2
+#      refresh: 5min
+        
+
+rp2040:
+  board: rpipico
+  framework:
+    # Au 2026/03/28, https://github.com/platformio/platform-raspberrypi ne connait pas rpipicow
+    # Required until https://github.com/platformio/platform-raspberrypi/pull/36 is merged
+    platform_version: https://github.com/maxgerhardt/platform-raspberrypi.git
+    
+# Enable logging
+logger:
+
+# Enable Home Assistant API
+api:
+  encryption:
+    key: "S2Y6RcJiuyDZZPE2bjX34cwJS7Mo70ud0UuViKgyJhM="
+
+ota:
+  - platform: esphome
+    password: "8d0d00b81dad884ee017166ef5431268"
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+
+  # Enable fallback hotspot in case wifi connection fails
+  ap:
+    ssid: "Pico-Test Fallback Hotspot"
+    password: "jn73s2GTbAXG"
+    
