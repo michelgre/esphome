@@ -23,7 +23,7 @@ external_components:
       #components: [ profshutter ]
       #  type: local
       #  path: components
-      refresh: never
+      refresh: 0s
 
 rp2:
   board: rpipicow
